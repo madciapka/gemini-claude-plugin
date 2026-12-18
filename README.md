@@ -1,5 +1,8 @@
 # Gemini CLI Plugin for Claude Code
 
+> [!WARNING]
+> **Archived — no longer maintained (December 2026).** Google has replaced Gemini CLI with Antigravity (`agy`), so this project is obsolete. It stays here read-only for reference. Modern coding agents can call `agy` (or any other agent CLI) directly from the shell, so a plugin like this is no longer needed.
+
 The [Codex plugin](https://github.com/openai/codex-plugin-cc) showed that giving Claude Code a second brain to delegate to is genuinely useful — code reviews, rescue debugging, adversarial design challenges. Gemini is just as capable in that role, and sometimes better depending on the task. So why not have both?
 
 This plugin brings Google's [Gemini CLI](https://github.com/google-gemini/gemini-cli) into Claude Code as a peer. Started from same architecture as the Codex plugin, same patterns — different model behind the curtain. Now evolved to allow task delegation of various kinds - from little things, to full plans or just simple research. 
